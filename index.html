@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consejos de Rascabuche y La Pulga ✨</title>
+    <style>
+        /* CSS Integrado: Colores y Estilo Infantil/Educativo */
+        :root {
+            --bg-color: #e0f2fe; /* Azul clarito y vivo */
+            --card-bg: #ffffff;
+            --text-main: #1e3a8a; /* Azul oscuro para lectura fácil */
+            --accent-color: #2563eb; /* El azul vibrante de la camisa de Rascabuche */
+            --btn-orange: #f97316; /* Naranja llamativo para interactuar */
+            --btn-orange-hover: #ea580c;
+            --yt-red: #ff0000; /* Rojo YouTube */
+        }
+
+        body {
+            font-family: 'Comic Sans MS', 'Chalkboard SE', 'Segoe UI', sans-serif;
+            background-color: var(--bg-color);
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            color: var(--text-main);
+        }
+
+        .container {
+            width: 90%;
+            max-width: 520px;
+            text-align: center;
+            padding: 35px;
+            background: var(--card-bg);
+            border-radius: 24px; /* Bordes más redondeados y amigables */
+            box-shadow: 0 12px 25px rgba(30, 58, 138, 0.15);
+            border: 4px solid #93c5fd;
+            transition: transform 0.3s ease;
+        }
+
+        .container:hover {
+            transform: scale(1.01);
+        }
+
+        .header-title {
+            font-size: 1.8rem;
+            margin: 10px 0;
+            color: var(--accent-color);
+        }
+
+        .subtitle {
+            font-size: 1rem;
+            color: #64748b;
+            margin-bottom: 25px;
+        }
+
+        /* Bocadillo de diálogo simulando que los personajes hablan */
+        .speech-bubble {
+            position: relative;
+            background: #f8fafc;
+            border: 3px solid #cbd5e1;
+            border-radius: 16px;
+            padding: 25px;
+            min-height: 100px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 30px;
+        }
+
+        #quote {
+            font-size: 1.3rem;
+            font-weight: bold;
+            line-height: 1.5;
+            margin: 0;
+            opacity: 1;
+            transition: opacity 0.3s ease;
+        }
+
+        .fade {
+            opacity: 0 !important;
+        }
+
+        /* Botón de acción principal */
+        .btn-action {
+            background-color: var(--btn-orange);
+            color: white;
+            border: none;
+            padding: 15px 32px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            border-radius: 50px;
+            cursor: pointer;
+            box-shadow: 0 5px 15px rgba(249, 115, 22, 0.4);
+            transition: all 0.2s ease;
+            margin-bottom: 25px;
+        }
+
+        .btn-action:hover {
+            background-color: var(--btn-orange-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 7px 20px rgba(249, 115, 22, 0.5);
+        }
+
+        .btn-action:active {
+            transform: translateY(1px);
+        }
+
+        hr {
+            border: 0;
+            height: 1px;
+            background: #e2e8f0;
+            margin: 20px 0;
+        }
+
+        /* Enlace al canal de YouTube */
+        .yt-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--yt-red);
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 0.95rem;
+            transition: color 0.2s;
+        }
+
+        .yt-link:hover {
+            color: #cc0000;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Encabezado del Canal -->
+        <div class="header-title">🐾 ¡Consejos de Rascabuche y La Pulga! 🐜</div>
+        <div class="subtitle">Presiona el botón para escuchar un gran consejo de tus amigos</div>
+        
+        <!-- Caja de Frase / Diálogo -->
+        <div class="speech-bubble">
+            <p id="quote">¡Hola amiguito! Presiona el botón de abajo para comenzar el día con mucha alegría y energía.</p>
+        </div>
+        
+        <!-- Botón Interactivo -->
+        <button class="btn-action" onclick="nuevaFrase()">🐾 ¡Dame un consejo!</button>
+        
+        <hr>
+
+        <!-- Conexión con tu Canal de YouTube -->
+        <a href="https://www.youtube.com/@rascabuche_pulga" target="_blank" class="yt-link">
+            📺 ¡Visita nuestro canal en YouTube para más historias!
+        </a>
+    </div>
+
+    <!-- JavaScript Integrado con la lista de frases ampliada -->
+    <script>
+        const frases = [
+            "El éxito comienza con la decisión de intentarlo.",
+            "Cada día es una nueva oportunidad para mejorar.",
+            "No tienes que ser perfecto para empezar, pero debes empezar para mejorar.",
+            "Los grandes logros nacen de pequeños esfuerzos repetidos.",
+            "Cree en ti incluso cuando nadie más lo haga.",
+            "El miedo disminuye cuando actúas.",
+            "Tu actitud determina tu dirección.",
+            "Nunca es tarde para convertirte en quien quieres ser.",
+            "Los obstáculos son oportunidades disfrazadas.",
+            "Avanza, aunque sea un paso a la vez.",
+            "La disciplina supera a la motivación cuando esta desaparece.",
+            "El progreso es progreso, por pequeño que parezca.",
+            "Lo imposible solo tarda un poco más.",
+            "Hoy es un buen día para empezar de nuevo.",
+            "Tu futuro depende de lo que hagas ahora.",
+            "No renuncies; los comienzos suelen ser difíciles.",
+            "El éxito es la suma de esfuerzos diarios.",
+            "Las excusas no construyen sueños.",
+            "Cada error te acerca a una mejor versión de ti.",
+            "Mantén la vista en la meta, no en los obstáculos.",
+            "Tu potencial es mayor de lo que imaginas.",
+            "La constancia vence al talento cuando el talento no trabaja.",
+            "Todo cambio comienza con una decisión.",
+            "Haz que tus acciones hablen más fuerte que tus palabras.",
+            "No te compares; compite contigo mismo.",
+            "Los sueños funcionan cuando tú trabajas por ellos.",
+            "La confianza se construye con acciones.",
+            "La mejor inversión es en ti mismo.",
+            "Si puedes imaginarlo, puedes construirlo.",
+            "Cada amanecer trae nuevas posibilidades.",
+            "La perseverancia convierte los desafíos en victorias.",
+            "No esperes el momento perfecto; créalo.",
+            "El éxito no es suerte, es preparación y esfuerzo.",
+            "A veces avanzar lento sigue siendo avanzar.",
+            "La única derrota real es dejar de intentarlo.",
+            "Tu historia aún se está escribiendo.",
+            "Los límites suelen estar en la mente.",
+            "Convierte los problemas en aprendizajes.",
+            "El esfuerzo de hoy será la recompensa de mañana.",
+            "Atrévete a salir de tu zona de confort.",
+            "No subestimes el poder de un pequeño paso diario.",
+            "La determinación abre puertas que el talento no puede abrir solo.",
+            "Tu mejor competencia eres tú mismo.",
+            "Hazlo con miedo, pero hazlo.",
+            "La paciencia y la constancia crean resultados extraordinarios.",
+            "Cada desafío es una oportunidad para crecer.",
+            "La diferencia entre soñar y lograr está en actuar.",
+            "Nunca sabes lo cerca que estás del éxito cuando decides rendirte.",
+            "El cambio que buscas empieza contigo.",
+            "Sigue adelante; tu esfuerzo valdrá la pena.",
+            "¡El aprendizaje es una aventura divertida, nunca dejes de explorar!",
+            "Escucha con atención a tus maestros y papás, ellos te guían con amor.",
+            "Los buenos modales abren puertas mágicas en todas partes.",
+            "Cuidar la naturaleza es cuidar el hogar de todos nuestros amiguitos animales.",
+            "Si algo no te sale a la primera, respira profundo y vuelve a intentarlo con una sonrisa.",
+            "Compartir tus juguetes y tu alegría te hace un verdadero superhéroe.",
+            "Cada pequeño paso que das en tus estudios te acerca a tus grandes sueños."
+        ];
+
+        let ultimoIndice = -1;
+
+        function nuevaFrase() {
+            const cuadroTexto = document.getElementById('quote');
+            cuadroTexto.classList.add('fade');
+            
+            setTimeout(() => {
+                let nuevoIndice;
+                do {
+                    nuevoIndice = Math.floor(Math.random() * frases.length);
+                } while (nuevoIndice === ultimoIndice);
+                
+                ultimoIndice = nuevoIndice;
+                cuadroTexto.innerText = frases[nuevoIndice];
+                cuadroTexto.classList.remove('fade');
+            }, 300);
+        }
+    </script>
+</body>
+</html>
